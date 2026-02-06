@@ -16,7 +16,7 @@
 }
 
 .page-icon {
-  color: var(--accent-cyan);
+  color: var(--accent-primary);
 }
 
 .page-header p {
@@ -72,8 +72,8 @@
 }
 
 .stat-icon.total {
-  background: rgba(6, 182, 212, 0.2);
-  color: var(--accent-cyan);
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--accent-primary);
 }
 
 .stat-icon.rate {
@@ -132,7 +132,7 @@
 }
 
 .chart-card h3 svg {
-  color: var(--accent-cyan);
+  color: var(--accent-primary);
 }
 
 .chart-empty {

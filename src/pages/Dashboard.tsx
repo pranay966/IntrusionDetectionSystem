@@ -43,8 +43,8 @@ export default function Dashboard() {
   const mlCount = history.filter((h) => h.output.modelType === 'ML').length
   const tlCount = history.filter((h) => h.output.modelType === 'TL').length
   const modelData = [
-    { name: 'ML', value: mlCount, color: '#06b6d4' },
-    { name: 'TL', value: tlCount, color: '#8b5cf6' },
+    { name: 'ML', value: mlCount, color: '#ffffff' },
+    { name: 'TL', value: tlCount, color: '#a3a3a3' },
   ].filter((d) => d.value > 0)
 
   const maliciousRate =

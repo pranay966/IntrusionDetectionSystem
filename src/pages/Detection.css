@@ -16,7 +16,7 @@
 }
 
 .page-icon {
-  color: var(--accent-cyan);
+  color: var(--accent-primary);
 }
 
 .page-header p {
@@ -81,14 +81,14 @@
 }
 
 .model-btn:hover {
-  border-color: var(--accent-cyan);
+  border-color: var(--accent-primary);
   color: var(--text-primary);
 }
 
 .model-btn.active {
-  background: rgba(6, 182, 212, 0.15);
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
 }
 
 .form-group textarea {
@@ -106,7 +106,7 @@
 
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--accent-cyan);
+  border-color: var(--accent-primary);
 }
 
 .form-group textarea::placeholder {
@@ -177,7 +177,7 @@
 }
 
 .loading-state svg {
-  color: var(--accent-cyan);
+  color: var(--accent-primary);
 }
 
 .empty-state p,
